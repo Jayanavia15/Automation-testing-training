@@ -52,34 +52,40 @@ debtToIncomeRatio = 35.0;*/
 
 // *************************************Assignment3*************************************
 console.log("************************Assignment3***********************");
-let customerName : string = "John Doe";
-let creditScore : number = 720;
-let income : number = 55000.0;
-let isEmployed : boolean = true;
-let debtToIncomeRatio : number = 35.0;
+// let customerName : string = "John Doe";
+// let creditScore : number = 720;
+// let income : number = 55000.0;
+// let isEmployed : boolean = true;
+// let debtToIncomeRatio : number = 35.0;
 
-if (creditScore >= 750) {
-    console.log("Loan is automatically approved");
+function loanEligibilityCheck (customerName : string, creditScore : number, income : number, isEmployed : boolean ,debtToIncomeRatio : number ) : void
+{
+if (creditScore>= 750) {
+    console.log(`${customerName} Loan is automatically approved"`);
 }
 else
     if (creditScore <= 750 && creditScore >=650) {
         // console.log("Additional checks required");
-        if( income >= 50000) {
-            if(isEmployed ===true) {
-                if(debtToIncomeRatio<=40) {
-                    console.log("Loan is approved");
+        if(income >= 50000) {
+            if(isEmployed === true) {
+                if(debtToIncomeRatio <=40) {
+
+                    console.log(`"${customerName} loan is approved"`);
                 }
                 else {
-                    console.log("Loan is denied");     
+                    console.log(`"${customerName} Loan is denied"`);     
                 }
             }else {
-                console.log("Loan is denied");
+                console.log(`"${customerName} Loan is denied"`);
             }
         }else{
-        console.log("Loan is denied");
+        console.log(`"${customerName} Loan is denied"`);
         }
      } else {
-        console.log("Loan is denied");
+        console.log(`"${customerName} Loan is denied"`);
     }
 
+}
 
+
+loanEligibilityCheck("John Doe", 720 , 55000, true ,35);
