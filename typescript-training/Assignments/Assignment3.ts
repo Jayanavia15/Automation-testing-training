@@ -70,19 +70,19 @@ else
             if(isEmployed === true) {
                 if(debtToIncomeRatio <=40) {
 
-                    console.log(`"${customerName} loan is approved"`);
+                    console.log(`${customerName} loan is approved`);
                 }
                 else {
-                    console.log(`"${customerName} Loan is denied"`);     
+                    console.log(`${customerName} Loan is denied`);     
                 }
             }else {
-                console.log(`"${customerName} Loan is denied"`);
+                console.log(`${customerName} Loan is denied`);
             }
         }else{
-        console.log(`"${customerName} Loan is denied"`);
+        console.log(`${customerName} Loan is denied`);
         }
      } else {
-        console.log(`"${customerName} Loan is denied"`);
+        console.log(`${customerName} Loan is denied`);
     }
 
 }
